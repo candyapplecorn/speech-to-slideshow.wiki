@@ -1,0 +1,1 @@
+[markdown-to-slides](https://github.com/partageit/markdown-to-slides) is a command line program based off of [remark](https://github.com/gnab/remark). `markdown-to-slides` takes a markdown file and converts it into an HTML slideshow using the `remark` library.
