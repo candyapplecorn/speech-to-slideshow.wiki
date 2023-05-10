@@ -3,3 +3,5 @@ After doing a fair amount of research, it seems that there are several options f
 You can run whisper AI locally but it is very slow. See: "_For example, I fed the audio from a 24-minute-long interview into Whisper, running on my M1 MacBook Pro; it took around 52 minutes to transcribe the whole file._" ([source](https://www.theverge.com/2022/9/23/23367296/openai-whisper-transcription-speech-recognition-open-source)).
 
 Computer devices like Apple iPhones and computers and also android phones all have local speech transcription built-in. It's not perfect but it's free and it's fast and it runs locally on whatever device the user may have. So it may be more convenient to perform the transcription live on the device rather than passing around a recorded audio file as an input for some other program or process step.
+
+Here's a dockerized web program called [web whisper](https://codeberg.org/pluja/web-whisper/wiki/Development-setup)
