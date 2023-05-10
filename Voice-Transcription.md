@@ -4,4 +4,4 @@ You can run whisper AI locally but it is very slow. See: "_For example, I fed th
 
 Computer devices like Apple iPhones and computers and also android phones all have local speech transcription built-in. It's not perfect but it's free and it's fast and it runs locally on whatever device the user may have. So it may be more convenient to perform the transcription live on the device rather than passing around a recorded audio file as an input for some other program or process step.
 
-Here's a dockerized web program called [web whisper](https://codeberg.org/pluja/web-whisper/wiki/Development-setup)
+Here's a dockerized web program called [web whisper](https://codeberg.org/pluja/web-whisper/wiki/Development-setup). Please see these instructions for running this program: [Web Whisper Docker Instructions](https://codeberg.org/pluja/web-whisper/wiki/Development-setup)
