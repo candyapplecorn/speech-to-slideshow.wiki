@@ -13,3 +13,7 @@ After hours of debugging, I am blocked because the program does not run on the M
 * https://codeberg.org/pluja/web-whisper/issues/35#issuecomment-910267
 
 In the meantime, I should focus on other things
+
+## My Special Statistics
+
+It looks like I speak at a rate of about 4000 words per 20 minutes. So that'd be about 12,000 words per hour. Looks like TED Talks have an [average spoken WPM of 173](https://virtualspeech.com/blog/average-speaking-rate-words-per-minute). Apparently based off the 20 minute sample I took, my average WPM is 200. Tony Robins' TED Talk's WPM was 201, for comparison.
