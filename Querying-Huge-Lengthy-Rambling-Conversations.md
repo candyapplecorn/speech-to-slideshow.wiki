@@ -5,3 +5,5 @@ I will need to create an index on a vector database. If I use pine cone, I can d
 Here is a video tutorial where a guy breaks down how to create an app where you give it a book and then you can ask questions about the book: [video](https://youtu.be/h0DHDp1FbmQ). 
 
 So what we would like to do is create a "Book" out of a conversation and then feed that into the vector database (pinecone) so that we can then query it later. Note, there are free versions of vector databases.
+
+Here's an [article](https://www.pinecone.io/learn/langchain-retrieval-augmentation/) from Pinecone's blog on how to use a text splitter to split up large chunks of data so they can be turned into embeddings.
