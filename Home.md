@@ -11,3 +11,5 @@ Here's an index:
 * [[Handling Massive Diatribes with Embeddings and Vector Databases|Querying Huge Lengthy Rambling Conversations]]
 
 * [[A Collection of Langchain Related Tutorials|Tutorials]]
+
+* [[LangChain Notes|LangChain]]
