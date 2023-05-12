@@ -22,4 +22,4 @@ It looks like I speak at a rate of about 4000 words per 20 minutes. So that'd be
 
 ## Paid API's
 
-[Whisper](https://openai.com/pricing) is $0.006 (about half a cent) per minute. Seems pretty cheap!
+[Whisper](https://openai.com/pricing) is $0.006 (about half a cent) per minute. Seems pretty cheap! So one hour of talking would cost 36 cents to transcribe.
