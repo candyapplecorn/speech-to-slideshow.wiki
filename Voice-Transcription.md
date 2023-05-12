@@ -19,3 +19,7 @@ EDIT: A day or so later, the maintainer of the pull request that was _supposed_ 
 ## My Special Statistics
 
 It looks like I speak at a rate of about 4000 words per 20 minutes. So that'd be about 12,000 words per hour. Looks like TED Talks have an [average spoken WPM of 173](https://virtualspeech.com/blog/average-speaking-rate-words-per-minute). Apparently based off the 20 minute sample I took, my average WPM is 200. Tony Robins' TED Talk's WPM was 201, for comparison.
+
+## Paid API's
+
+[Whisper](https://openai.com/pricing) is $0.006 (about half a cent) per minute. Seems pretty cheap!
