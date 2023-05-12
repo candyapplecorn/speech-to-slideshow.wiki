@@ -7,3 +7,5 @@ Here is a video tutorial where a guy breaks down how to create an app where you 
 So what we would like to do is create a "Book" out of a conversation and then feed that into the vector database (pinecone) so that we can then query it later. Note, there are free versions of vector databases.
 
 Here's an [article](https://www.pinecone.io/learn/langchain-retrieval-augmentation/) from Pinecone's blog on how to use a text splitter to split up large chunks of data so they can be turned into embeddings.
+
+Looks like Cohere wants [512 or less tokens](https://docs.cohere.com/docs/embeddings) for its embedding content size.
