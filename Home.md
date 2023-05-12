@@ -1,5 +1,7 @@
 ## Welcome to the speech-to-slideshow wiki!
 
+I am using this wiki as a general research bucket for not only this project but other projects that also will be using [LangChain](https://docs.langchain.com/docs/).
+
 Here's an index:
 
 * [[Converting Markdown to a Slideshow|Markdown to Slideshow]]
