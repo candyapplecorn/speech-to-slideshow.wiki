@@ -1,9 +1,11 @@
-Welcome to the speech-to-slideshow wiki!
+## Welcome to the speech-to-slideshow wiki!
 
-[[Converting Markdown to a Slideshow|Markdown to Slideshow]]
+Here's an index:
 
-[[Transcribing Voice to Text|Voice Transcription]]
+* [[Converting Markdown to a Slideshow|Markdown to Slideshow]]
 
-[[Handling Massive Diatribes with Embeddings and Vector Databases|Querying Huge Lengthy Rambling Conversations]]
+* [[Transcribing Voice to Text|Voice Transcription]]
 
-[[A Collection of Langchain Related Tutorials|Tutorials]]
+* [[Handling Massive Diatribes with Embeddings and Vector Databases|Querying Huge Lengthy Rambling Conversations]]
+
+* [[A Collection of Langchain Related Tutorials|Tutorials]]
