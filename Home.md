@@ -5,3 +5,5 @@ Welcome to the speech-to-slideshow wiki!
 [[Transcribing Voice to Text|Voice Transcription]]
 
 [[Handling Massive Diatribes with Embeddings and Vector Databases|Querying Huge Lengthy Rambling Conversations]]
+
+[[A Collection of Langchain Related Tutorials|Tutorials]]
