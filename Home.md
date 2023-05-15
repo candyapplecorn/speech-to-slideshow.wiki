@@ -4,9 +4,9 @@ I am using this wiki as a general research bucket for not only this project but 
 
 ## Docs with Diagrams
 
-[[Creating a Queryable Knowledge Base|Upserting LLM Generated document embeddings in a storage service and a vector database]]
+* [[Creating a Queryable Knowledge Base|Upserting LLM Generated document embeddings in a storage service and a vector database]]
 
-Here's an index:
+## Here's an index:
 
 * [[Converting Markdown to a Slideshow|Markdown to Slideshow]]
 
