@@ -4,6 +4,7 @@ I am using this wiki as a general research bucket for not only this project but 
 * [LangChain](https://docs.langchain.com/docs/) - The framework for gluing together different AI tools
 * [Cohere.ai](https://cohere.ai/) - An LLM
 * [Pinecone](https://www.pinecone.io/) - A vector database that also includes an out-of-the-box similarity search algorithm
+* [Upstash](https://docs.upstash.com/redis) - Redis-as-a-service with a free tier
 
 ## Docs with Diagrams
 
