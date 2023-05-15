@@ -1,6 +1,9 @@
 ## Welcome to the speech-to-slideshow wiki!
 
-I am using this wiki as a general research bucket for not only this project but other projects that also will be using [LangChain](https://docs.langchain.com/docs/).
+I am using this wiki as a general research bucket for not only this project but other projects that also will be using:
+* [LangChain](https://docs.langchain.com/docs/) - The framework for gluing together different AI tools
+* [Cohere.ai](https://cohere.ai/) - An LLM
+* [Pinecone](https://www.pinecone.io/) - A vector database that also includes an out-of-the-box similarity search algorithm
 
 ## Docs with Diagrams
 
