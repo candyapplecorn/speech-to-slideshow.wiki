@@ -1,0 +1,1 @@
+Here's the API documentation on how to [insert a vector](https://docs.pinecone.io/reference/upsert) (an embedding). Note - we can store the text being embedded too, as `metadata`. Convenient! We can also store arbitrary data in `metadata`, so we could include an md5 hash there too!
