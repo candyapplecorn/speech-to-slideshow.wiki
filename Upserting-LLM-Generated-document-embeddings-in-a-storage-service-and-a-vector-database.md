@@ -1,4 +1,4 @@
-This diagram describes the control flow for upsetting and beddings into the vector database as well as the storage solution.
+This diagram describes the control flow for upserting beddings into the vector database as well as the storage solution.
 
 [Context](https://github.com/austinrafter/interactive-resume) - I'd like to add a knowledge base to the [interactive resume project](https://github.com/austinrafter/interactive-resume). However I will later use the same strategy for this speech to slideshow application.
 
