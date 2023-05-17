@@ -21,3 +21,5 @@ I am using this wiki as a general research bucket for not only this project but 
 * [[A Collection of Langchain Related Tutorials|Tutorials]]
 
 * [[LangChain Notes|LangChain]]
+
+* Example of a [document powered AI chatbot](https://www.mendable.ai/)
