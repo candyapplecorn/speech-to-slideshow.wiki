@@ -10,6 +10,8 @@ I am using this wiki as a general research bucket for not only this project but 
 
 * [[Creating a Queryable Knowledge Base|Upserting LLM Generated document embeddings in a storage service and a vector database]]
 
+* [[Local Versus Cloud Infrastructure|Local Development Infrastructure Versus Cloud Infrastructure]]
+
 ## Here's an index:
 
 * [[Converting Markdown to a Slideshow|Markdown to Slideshow]]
